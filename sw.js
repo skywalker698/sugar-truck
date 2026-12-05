@@ -1,6 +1,6 @@
-const V = 'truck-search-v1';
+const V = 'truck-search-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest',
-  './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png'];
+  './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png', './icon-maskable-512.png'];
 const NAV_TIMEOUT = 4000; // สัญญาณอ่อน: รอเครือข่ายไม่เกิน 4 วินาที แล้วใช้แคชแทน
 
 self.addEventListener('install', e => {
